@@ -1,0 +1,25 @@
+The keyboard is split into two halves - each half has four rows of six keys.
+ 
+![keyboard_design](https://user-images.githubusercontent.com/5371724/222570119-c1fa1a20-a411-4cc4-b1cc-7f714251edec.jpg)
+
+There are therefore eight rows in total:
+
+| Row | Keys |
+|-----|------|
+|  0  | `v c x z SHIFT` (row 0 has the last key missing)|
+|  1  | `g f d s a CTRL` |
+|  2  | `t r e w q DOWN` |
+|  3  | `5 4 3 2 1 UP` |
+|  4  | `6 7 8 9 0 DELETE` |
+|  5  | `y u i o p ;` |
+|  6  | `h j k l . ENTER` |
+|  7  | `b n m LEFT RIGHT` |
+
+Keyboard is at port `0rr0xh`
+
+Set **one** of A8 - A15 low to read a row into bits D0 - D5 (low = pressed)
+
+```
+e.g.         LD  BC,0hFE00
+             IN  A, (C)         ; A contains keys V,C,X,Z,Shift,Right
+```
