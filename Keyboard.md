@@ -20,6 +20,6 @@ Keyboard is at port `0rr0xh`
 Set **one** of A8 - A15 low to read a row into bits D0 - D5 (low = pressed)
 
 ```
-e.g.         LD  BC,0hFE00
-             IN  A, (C)         ; A contains keys V,C,X,Z,Shift,Right
+e.g.         LD  BC,0hFD00      ; A9 is low -> Read Row 1
+             IN  A, (C)         ; A contains keys G, F, D, S, A, CTRL
 ```
