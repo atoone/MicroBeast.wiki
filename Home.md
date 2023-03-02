@@ -4,8 +4,8 @@ This Wiki is intended to be the primary source of technical information about th
 
 # Hardware
 
-* Memory System
-* Keyboard
+* [[Memory System|memory-system]]
+* [[Keyboard|keyboard]]
 * Serial comms
 * GPIO
 * RTC
