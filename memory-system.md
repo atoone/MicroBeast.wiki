@@ -12,7 +12,7 @@ To set the mapping for a given physical bank, write the required virtual bank nu
 | 070h	|  0:   0000h - 3fffh   |
 | 071h  |  1:   4000h - 7fffh  |
 | 072h	|  2:   8000h - bfffh | 
-| 73h	|  3:   c000h - ffffh  |
+| 073h	|  3:   c000h - ffffh  |
 
 
 Note that on reset, bank mapping is disabled. CPU addresses map to the start of the Flash ROM. 
