@@ -20,3 +20,5 @@ This  Wiki is intended to be the primary source of technical information about t
 Serial comms are provided over USB-C. Windows users are recommended to use TeraTerm - available here: https://ttssh2.osdn.jp/index.html.en
 
 To assemble Z80 code I use Tasm3.2 - available here: https://github.com/wwarthen/RomWBW/tree/master/Tools/tasm32
+
+Edit fonts for 14 segment LED displays online with the MicroBeast font editor: https://feertech.com/microbeast/font/
