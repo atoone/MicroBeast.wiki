@@ -10,7 +10,7 @@ This  Wiki is intended to be the primary source of technical information about t
 
 * [[Memory System|memory-system]]
 * [[Keyboard|keyboard]]
-* [[Serial comms|serial-uart]]
+* [[Serial comms|Serial-Communications]]
 * GPIO
 * RTC
 * Audio
