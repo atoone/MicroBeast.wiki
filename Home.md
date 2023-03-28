@@ -8,6 +8,7 @@ This  Wiki is intended to be the primary source of technical information about t
 
 ![architecture](https://user-images.githubusercontent.com/5371724/222683227-554ffda2-de89-4155-9cd7-59be0b68541d.png)
 
+* [[IO Decoding|io-decoding]]
 * [[Memory System|memory-system]]
 * [[Keyboard|keyboard]]
 * [[Serial comms|Serial-Communications]]
