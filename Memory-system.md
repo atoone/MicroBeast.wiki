@@ -24,3 +24,9 @@ To enable bank mapping, write:
 | 074h  	|  0:   Mapping disabled |     	
 | |  1:   Mapping enabled |
 
+Only Bit 0 is used when enabling or disabling bank mapping.
+
+When writing to the memory system registers, address line A3 is ignored, so I/O addresses 078h - 07Bh map to pages 0-3 as above.
+Address line A2 will always select the bank enable register, so addresses 074h-077h and addresses 07Ch-07Fh can all be used to enable or disable mapping.
+
+However, for future compatibility, it's recommended only the addresses 070h - 074h are used to control memory mapping.
