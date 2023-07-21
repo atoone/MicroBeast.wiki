@@ -6,8 +6,18 @@ Before you dive into building MicroBeast, please read the leaflet enclosed with 
 
 The keyboard requires the most care to ensure the mechanism works well. It's strongly suggested that you solder each key switch in place by soldering only **two** of the pins - on opposite corners - until you are happy that the whole keyboard is properly aligned. Check that the pins are equal, so the switch sits neatly in place over the square marked on the silkscreen. Solder all of the switches in place this way, then check that they are all completely flat to the PCB. If a corner of a switch is lifted, press it down from one side of the PCB, whilst heating the appropriate pin on the other side.
 
+<img src="https://github.com/atoone/MicroBeast/assets/5371724/9aa48be3-dd28-453a-b868-af3c2129e826" width="100">
+
 Check that the switches are all square on the board - you can put a straight edge along the top of each row of switches to see that they line up. Then you can press all of the key caps in place. The key caps tend to naturally rotate (the key frame will prevent this), but once they are all fitted you can visually check that they all are flat and parallel to the PCB. Again, you can heat a pin of the underlying key switch if a key appears raised, and press it down into place.
 
 The key frame is a close fit to the keys caps. Remove the protective sheets from both sides, and place it over the keyboard. With a little bit of wriggling the frame should slide snugly over the key caps. Don't press it completely down, but let it sit level with the top of the key caps. If a key cap cannot be lined up, check the switch for being straight and level, and sitting at the centre of the square shown on the silkscreen.
 
+<img src="https://github.com/atoone/MicroBeast/assets/5371724/2b920276-5fea-4130-8065-dd33730abc9d" width="250">
+
 Now take the four PCB mounts with long bolts and a small collet. Unscrew the bolts and place each collet under one of the four mount holes on the keyboard frame. Slide the bolt through the frame, collet and PCB, and fit the PCB mount under the PCB so that the self-adhesive pad is straight and within the edges of the PCB.
+
+<img src="https://github.com/atoone/MicroBeast/assets/5371724/c8e320c9-b673-4be2-bf71-5a56a221323d" width="250">
+
+Once the frame is lightly bolted in place, check that all of the keys are free to move - you should feel them click when you press and release them. If any are binding, check the switch underneath for being flat and square on the PCB. With all keys checked, tighten the bolts on the key frame.
+
+The key labels can be carefully peeled away from the sheet and applied to the matching key cap. Put each label lightly in place, then once you are happy that the label is central on the key cap and aligned squarely, press it firmly into place, rubbing from the centre of the lable to the edges.
