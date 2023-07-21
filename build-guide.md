@@ -20,7 +20,9 @@ Now take the four PCB mounts with long bolts and a small spacer washer. Unscrew 
 
 Once the frame is lightly bolted in place, check that all of the keys are free to move - you should feel them click when you press and release them. If any are binding, check the switch underneath for being flat and square on the PCB. With all keys checked, tighten the bolts on the key frame.
 
-The key labels can be carefully peeled away from the sheet and applied to the matching key cap. Put each label lightly in place, then once you are happy that the label is central on the key cap and aligned squarely, press it firmly into place, rubbing from the centre of the lable to the edges.
+## Key Labels
+
+The key labels can be carefully peeled away from the sticker sheet and applied to the matching key cap. Put each label lightly in place, then once you are happy that the label is central on the key cap and aligned squarely, press it firmly into place, rubbing from the centre of the lable to the edges.
 
 # Mounting the PCB
 
