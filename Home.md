@@ -1,5 +1,9 @@
 Welcome to the MicroBeast wiki!
 
+# New - [[Build Guide|build-guide]]
+
+Just got the kit? Check out the build guide for tips.
+
 ![icon_logo](https://user-images.githubusercontent.com/5371724/222575278-575329af-3490-45b8-ac0b-ffbb7e1e7d8a.png)
 
 This  Wiki is intended to be the primary source of technical information about the MicroBeast Z80 computer.
