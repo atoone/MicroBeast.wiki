@@ -28,6 +28,11 @@ The key labels can be carefully peeled away from the sticker sheet and applied t
 
 The kit is supplied with two display filter strips, with one being spare. Assemble the four LED display modules before applying the strip. The filter strip has clear backing plastic that can be peeled off, leaving a lightly adhesive surface. A light spray of water on the strip can help to stick it down onto the LED modules. Put it in place, then smooth it flat with a clean dry cloth. The strip can be peeled off and repositioned if necessary.
 
+<img src="https://github.com/atoone/MicroBeast/assets/5371724/dce292b6-3174-4db4-9e79-28846bb359b6" width="450">
+<br/>
+<img src="https://github.com/atoone/MicroBeast/assets/5371724/ce2559f3-ce65-48ba-a7f6-84163acd5c74" width="450">
+
+
 # Mounting the PCB
 
 Complete the build as outlined in the leaflet, and go through all of the checks to ensure that MicroBeast is working before you mount it on the lid of the box. The easiest way to align the PCB is to open the box so that the lid is flat on your work surface and the box can be closed onto it. Put the PCB on the lid and check that the box closes without scraping the edges. Once you're happy, take note of the position, remove the plastic from the sticky pads on each of the six PCB mounts, and place it lightly back onto the lid. Check the box still closes, then press the pads into place to ensure a strong bond.
