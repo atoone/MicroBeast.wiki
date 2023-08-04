@@ -4,7 +4,7 @@ When MicroBeast starts up it runs a boot sequence that checks out the hardware. 
 
 ## First Beep
 
-For the first boot attempt, I recommend you connect power and check that MicroBeast beeps (middle C). This is the first action the ROM performs after attempting to set the PIO to a default state. If there is no beep, then check power, clock and the glue logic for problems, and that the speaker circuit is functioning.
+For the first boot attempt, I recommend you connect power from a safe, current limited source and check that MicroBeast beeps (middle C). This is the first action the ROM performs after attempting to set the PIO to a default state. If there is no beep, then check power, clock and the glue logic for problems, and that the speaker circuit is functioning.
 
 The speaker is driven by the output pin of the UART, and at this stage no RAM is paged in, the PIO and I2C peripherals are unused.
 
