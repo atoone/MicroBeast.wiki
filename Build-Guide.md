@@ -2,6 +2,10 @@
 
 Before you dive into building MicroBeast, please read the leaflet enclosed with the kit carefully. The parts are shared between the six bags sent with the kit, and the parts list shows the recommended order for assembly. First solder the items hightlighted in green on the parts list from each of the bags, then the items highlighted in yellow, then the remaining items in order.
 
+# Errata /  Notes
+
+Note that C38 is marked on the PCB as a polarised electrolytic, but the kits are supplied with a non-polarised bead capacitor that is a working substitute.
+
 # Keyboard
 
 The keyboard requires the most care to ensure the mechanism works well. It's strongly suggested that you solder each key switch in place by soldering only **two** of the pins - on opposite corners - until you are happy that the whole keyboard is properly aligned. Check that the pins are equal, so the switch sits neatly in place over the square marked on the silkscreen. Solder all of the switches in place this way, then check that they are all completely flat to the PCB. If a corner of a switch is lifted, press it down from one side of the PCB, whilst heating the appropriate pin on the other side.
