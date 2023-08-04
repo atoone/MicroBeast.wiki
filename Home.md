@@ -4,12 +4,15 @@ Welcome to the MicroBeast wiki!
 
 This  Wiki is intended to be the primary source of technical information about the MicroBeast Z80 computer.
 
-# New - [[Build Guide|build-guide]]
+# [[Build Guide|build-guide]]
 
 Just got the kit? Check out the [[build guide|build-guide]] for tips.
 
 <img align="right" src="https://github.com/atoone/MicroBeast/assets/5371724/91cd11e3-d5c1-4cff-9976-2a54e7399485"/>
 
+# [[User Manual|user-manual]]
+
+The [[user manual|user-manual]] will help you getting started with MicroBeast.
 
 
 # Hardware
