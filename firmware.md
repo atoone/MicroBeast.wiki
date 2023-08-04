@@ -12,7 +12,7 @@ Then the firmware will display the current time from the RTC and wait for a key 
 
 Use the up and down arrows to select an item in the main menu
 
-* [Launch CP/M|cpm]
+* [[Launch CP/M|cpm]]
 * [Memory Editor](#memory-editor)
 * [Y-Modem Transfer](#y-modem)
 * [Set Date](#set-date)
@@ -22,9 +22,13 @@ Use the up and down arrows to select an item in the main menu
 
 The memory editor allows you to view, edit and execute CPU memory.
 
+-- more information to come --
+
 # Y Modem
 
 The Y-Modem tool allows you to upload data from a host PC to the CPU memory, or Physical memory and then optionally write that data to the Flash ROM.
+
+-- more information to come --
 
 # Set Date
 
