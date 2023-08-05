@@ -18,7 +18,7 @@ Then the firmware will display the current time from the RTC and wait for a key 
 
 Use the up and down arrows to select an item in the main menu
 
-* [[Launch CP/M|cpm]]
+* [[Launch CP/M|cp-m]]
 * [Memory Editor](#memory-editor)
 * [Y-Modem Transfer](#y-modem)
 * [Set Date](#set-date)
