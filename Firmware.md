@@ -60,7 +60,7 @@ To specify a physical address, use the sequence `_pXX` to specify the page numbe
 
 The `CPU (logical) address` option allows you to manually enter a destination address as a four digit hex value `0000` to `FFFF`.
 
-The `Physical address` option will require you to enter a target page number (from `20` to `3F`) and an offset in that page (`0000` to `3FFF`).
+The `Physical address` option will require you to enter a target page number (from `20` to `3F`) and an offset in that page (`0000` to `3FFF`). Files will be loaded into physical memory by switching Page 1 of logical memory (CPU address `4000h` onwards) to point to the relevant physical memory address.
 
 ## Starting transfer
 
@@ -84,6 +84,10 @@ The `Copy to flash` option will prompt for a page in ROM to write (from `00` to 
 `CP/M drive B` will start CP/M, but will not format the default RAM disk starting at page `24` as normal. Instead any data loaded with Y-Modem will appear as drive B. Use `cpmtools` to create a disk image for use with MicroBeast.
 
 `Update firmware` will write the file to Flash page `0`. You will be prompted before the write is performed. See the warnings in `Copy to Flash`.
+
+## Paging during Y-Modem transfers.
+
+Note that Y-Modem uses logical page 1 (CPU address `4000` to `7FFF`) to load data into physical memory. After a transfer has completed, it does NOT restore page 1 to its previous target page. Programs running after Y-Modem has been called should always reset page registers to their preferred values to ensure reliable operation.
 
 # Set Date
 
