@@ -74,7 +74,7 @@ Once transfer is complete, the firmware will report the number of bytes transfer
 
 You then have a number of options:
 
-* Copy to flash - write the file to an address in Flash ROM
+* Copy to flash - write the file to an address in Flash ROM (**CAUTION: this cannot be undone**)
 * CP/M drive B - start CP/M with any data in pages `24` onwards left intact as RAM Drive B
 * Update firmware - write the file to Page 0 of Flash ROM (**CAUTION: this cannot be undone**)
 * Main menu - return to the main firmware menu
