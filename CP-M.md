@@ -30,7 +30,7 @@ The base MicroBeast image comes with a small number of example programs.
 
 ## Disk Images
 
-The MicroBeast CP/M bios uses disk images following the `Memotech-type 50` format (248K). These images can be manipulated using the `CPMTOOLS` utilities (available here: https://www.cpm8680.com/cpmtools/ ) and the following `diskdefs` entry:
+The MicroBeast CP/M bios uses disk images following the `Memotech-type 50` format (248K). These images can be manipulated using the `CPMTOOLS` utilities (available here: https://www.cpm8680.com/cpmtools/ ) and the following `diskdefs` entry (check this is in the `diskdefs` file supplied with your version of CPMTools, or manually add it):
 
 ```
 diskdef memotech-type50
@@ -45,7 +45,7 @@ diskdef memotech-type50
 end
 ```
 
-The precompiled CP/M boot sector is available in the MicroBeast GitHub folder, here: https://github.com/atoone/MicroBeast/tree/main/firmware/cpm
+The precompiled CP/M boot sector (`cpm22.bin`) is available in the MicroBeast GitHub folder, here: https://github.com/atoone/MicroBeast/tree/main/firmware/cpm
 
 Using these, a blank disk image can be created with:
 
