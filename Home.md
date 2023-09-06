@@ -24,6 +24,7 @@ The [[user manual|user-manual]] will help you getting started with MicroBeast.
 * [[Keyboard|keyboard]]
 * [[Serial comms|Serial-Communications]]
 * [[GPIO]]
+* [[I2C]]
 * RTC
 * Audio
 
