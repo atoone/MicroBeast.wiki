@@ -4,16 +4,16 @@ The keyboard is split into two halves - each half has four rows of six keys.
 
 There are therefore eight rows in total:
 
-| Row | Keys |
-|-----|------|
-|  0  | `v c x z SHIFT` (row 0 has the last key missing)|
-|  1  | `g f d s a CTRL` |
-|  2  | `t r e w q DOWN` |
-|  3  | `5 4 3 2 1 UP` |
-|  4  | `6 7 8 9 0 DELETE` |
-|  5  | `y u i o p ;` |
-|  6  | `h j k l . ENTER` |
-|  7  | `b n m LEFT RIGHT` |
+| Row | Port   | Keys (Bit 0 -> Bit 6) |
+|-----|--------|------|
+|  0  | 0FE00h | `v c x z SHIFT` (row 0 has the last key missing)|
+|  1  | 0FD00h | `g f d s a CTRL` |
+|  2  | 0FB00h | `t r e w q DOWN` |
+|  3  | 0F700h | `5 4 3 2 1 UP` |
+|  4  | 0EF00h | `6 7 8 9 0 DELETE` |
+|  5  | 0DF00h | `y u i o p ;` |
+|  6  | 0BF00h | `h j k l . ENTER` |
+|  7  | 07F00h | `b n m SPACE LEFT RIGHT` |
 
 Keyboard is at port `0rr0xh`
 
