@@ -8,6 +8,6 @@ After booting, the [[firmware|firmware]] provides the clock display and main men
 
 # CP/M
 
-MicroBeast has a [[CP/M distribution|cpm]] installed with the firmware.
+MicroBeast has a [[CP/M distribution|cp-m]] installed with the firmware.
 
 
