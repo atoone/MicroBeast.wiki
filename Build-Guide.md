@@ -26,7 +26,7 @@ Once the frame is lightly bolted in place, check that all of the keys are free t
 
 ## Key Labels
 
-The key labels can be carefully peeled away from the sticker sheet and applied to the matching key cap. Put each label lightly in place, then once you are happy that the label is central on the key cap and aligned squarely, press it firmly into place, rubbing from the centre of the lable to the edges.
+The key labels can be carefully peeled away from the sticker sheet and applied to the matching key cap. Put each label lightly in place, then once you are happy that the label is central on the key cap and aligned squarely, press it firmly into place, rubbing from the centre of the label to the edges.
 
 # Display Filter
 
