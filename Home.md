@@ -4,6 +4,11 @@ Welcome to the MicroBeast wiki!
 
 This  Wiki is intended to be the primary source of technical information about the MicroBeast Z80 computer.
 
+# BIOS Update 1.6
+
+The release candidate for BIOS version 1.6 is now available [[here|https://github.com/atoone/MicroBeast/tree/main/firmware/build]]. Use with 
+extreme caution. Click here for [[Release notes|release-notes]]
+
 # [[Build Guide|build-guide]]
 
 Just got the kit? Check out the [[build guide|build-guide]] for tips.
